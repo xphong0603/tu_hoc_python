@@ -11,4 +11,3 @@ while True :
 
 print("Chu vi tam giác là:", chu_vi(a, b, c))
 
-
