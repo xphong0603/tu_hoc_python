@@ -8,4 +8,5 @@ def tieu_vat(chi_tieu, so_tien_ban_dau):
              print("Hãy nhập số tiền lớn hơn hoặc bằng 1000")
         except ValueError:
             print("Lỗi!Chỉ nhập được số!")
+            break
             
