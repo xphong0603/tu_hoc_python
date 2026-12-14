@@ -1,9 +1,5 @@
 print("-----Bãi đỗ xe-----")
 
-xe = []
-xe.append("Ô tô")
-xe.append("Xe máy")
-xe.append("Xe đạp")
 
 def chon_xe(loai_xe):
     if loai_xe == 1:

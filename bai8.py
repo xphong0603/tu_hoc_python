@@ -10,5 +10,4 @@ while True :
     print("Ba cạnh chưa hợp lệ, vui lòng nhập lại!")
 
 print("Chu vi tam giác là:", chu_vi(a, b, c))
-
-
+ 
